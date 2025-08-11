@@ -1,0 +1,391 @@
+/* Datei für das Aussehen der Webseiten-----IM EINSATZ------------------------------------------------------------- */
+/*----------Input-Styl-Text----------*/
+input, textarea, select, button, table, th, td, tr {
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+/*----------Grundlegende Reset-Regeln----------*/
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  text-decoration: none;
+}
+/*--------------Fixierter Header----------*/
+header {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to right, red, blue);
+  font-family: 'Arial', sans-serif;
+  font-size: 13px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* wichtig für Animation */
+  position: fixed; /* für absolute Positionierung im Inneren */
+  z-index: 9999; /* höher als andere Elemente */
+}
+
+/*-------------Inhalt im Header-------------*/
+.header-inhalt {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+/*----------Logo im Header---------*/
+header img {
+  height: 50px;
+}
+
+/*----------Hauptinhalt----------*/
+main {
+  font-family: 'Arial', sans-serif;
+  font-size: 13px;
+  padding-top: 100px;                 /* Platz für den fixierten Header */
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+/*---------- H A U P T A N S I C H T FÜR ALLE SEITEN MIT <body> ----------Hauptformat----------*/
+body {
+  font-family: 'Arial', sans-serif;
+  font-size: 13px;
+  margin-top: 100px;                               /* Höhe des Headers, anpassen je nach tatsächlicher Größe */
+  padding: 0;
+  background: linear-gradient(to right, red, blue); /* Rot zu Blau */
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/*----------Überschrift h1----------*/
+h1 {
+  font-family: 'Arial', sans-serif;
+  font-size: 35px;
+  color: black;
+  margin-bottom: 7px;
+}
+
+/*----------Überschrift h1----------*/
+h2 {
+  font-family: 'Arial', sans-serif;
+  font-size: 24px;
+  color: darkblue;
+  margin-bottom: 7px;
+}
+
+/*----------Überschrift h1----------*/
+h3 {
+  font-family: 'Arial', sans-serif;
+  font-size: 13px;
+  color: darkred;
+  margin-bottom: 7px;
+}
+
+/*----------Tabellen----------*/
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background-color: lightcyan;
+  border: 1px solid black;
+  margin-top: 20px;
+}
+/*----------Kopfzeilen----------*/
+th { 
+  font-size: 15px;
+  padding: 12px 15px ;
+  border: 1px solid black;
+  text-align: left;
+  background-color: lightgray;
+  color: black;  
+}
+
+/*----------tr= einzelne Tabellenzeile, td= Datenzeile----------*/
+td, tr { 
+  font-size: 13px;
+  padding: 12px 15px;
+  border: 1px solid black;
+  text-align: left;
+  background-color: lightgray;
+  color: black;  
+}
+
+/*----------Buttons----------*/
+#backToTop {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  z-index: 100;              /* Je höher die Zahl, umso früher wird angezeigt */
+  padding: 10px 15px;
+  font-size: 16px;
+  background-color: silver;
+  color: white;
+  border: 2px solid gray;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#backToTop:hover {
+  transform: translateY(-3px);        /* Leichtes verschieben beim Hover */
+  box-shadow: 0 12px 24px grey;       /* leichter Schatten beim verschieben */
+}
+
+.button-bearbeiten,
+.button-loeschen { 
+  display: inline-flex;               /* flex-direction: untereinander */
+  width: 130px;                       /* feste Breite */
+  height: 40px;                       /* feste Höhe */
+  line-height: 40px;                  /* Vertikale Zentrierung des Texts */
+  text-align: center;                 /* Zentrierter Text */
+  margin: 10px auto;                  /* Abstand nach rechts */
+  border-radius: 7px;                 /* Rundung */
+  text-decoration: none;              /* Kein Unterstrich */ 
+  font-size: 13px;                    /* Schriftgröße */
+  font-weight: bold;                  /* Fett */
+  color: black;                       /* Textfarbe */
+  padding: 10px 10px;                 /* Größe des Buttons */
+  border: 2px solid gray;             /* Grauer Rahmen */
+  cursor: pointer;                    /* Mauszeiger als Hand */
+  align-items: center;                /* Zentriert entlang der Kreuzachse */
+  justify-content: center;            /* Zentriert waagerecht im Container */
+  gap: 2px;                           /* Lücke zwischn den Buttons */
+  box-sizing: border-box;             /* Padding wird mitgerechnet */
+  transition: background-color 0.3s ease, 
+    transform 0.2s ease;              /* Gibt dem Übergang ein natürliches Gefühl */
+}
+
+.button-loeschen{
+  background-color: orangered; 
+}
+
+.button-bearbeiten {
+  background-color: aqua;
+}
+
+.button-auswaehlen {
+  font-size: 17px;                    /* Schriftgröße */
+  font-weight: bold;                  /* Fett */
+  text-align: center;                 /* Horizontale Zentrierung */
+  height: 50px;                       /* Einheitliche, größere Höhe */
+  width: 220px;                       /* Breitere Fläche */
+  display: inline-flex;               /* Buttons befinden sich nebeneinander */
+  justify-content: center;            /* Horizontale Zentrierung */
+  align-items: center;                /* Vertikale Zentrierung */
+  white-space: nowrap;                /* Kein Zeilenumbruch */
+  line-height: normal;                /* Einheitlicher Textfluss */
+  gap: 8px;                           /* Abstand zwischen Icon und Text, falls nötig */
+  background-color: lemonchiffon;     /* Hintergrundfarbe */
+  color: black;                       /* Textfarbe */
+  border: 2px solid gray;             /* Grauer Rahmen */
+  border-radius: 7px;                 /* Rundung */
+  cursor: pointer;                    /* Mauszeiger als Hand */
+  text-decoration: none;              /* Entfernt die Unterstreichung */
+  transition: background-color 0.3s ease, 
+    transform 0.2s ease;              /* Gibt dem Übergang ein natürliches Gefühl */
+}
+
+.button-bearbeiten:hover {
+  transform: translateY(-3px);        /* Leichtes verschieben beim Hover */
+  box-shadow: 0 12px 24px grey;       /* leichter Schatten beim verschieben */
+}
+
+.button-loeschen:hover {
+  transform: translateY(-3px);        /* Leichtes verschieben beim Hover */
+  box-shadow: 0 12px 24px grey;       /* leichter Schatten beim verschieben */
+}
+
+.button-auswaehlen:hover {
+  transform: translateY(-3px);        /* Leichtes verschieben beim Hover */
+  box-shadow: 0 12px 24px grey;       /* leichter Schatten beim verschieben */
+}
+/*---------- H A U P T M E N Ü ---------- Auswahlbox zur Auswahl von Verarbeitungen */
+.start-buttons {
+  display: grid;
+  align-items: center;   
+  justify-items: center;
+  gap: 20px; 
+  color: black;
+  margin-top: 23px;
+  grid-template-columns: repeat(4, 240px);
+  border-radius: 12px; 
+}
+
+/*----------Hauptcontainer für Tabellen und Aktionen----------*/
+.tabelle {
+  max-width: 1600px;
+  margin: 27px auto;
+  padding: 20px;
+  background-color: lightgray;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px grey;
+  border-collapse: collapse; 
+  border: 2px solid black;
+  margin-top: 10px;
+}
+
+/*----------Formulare----------*/
+form {
+  background-color: lightgray;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px grey;
+  position: relative;
+  z-index: 1;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid gray;
+  border-radius: 3px;
+  box-sizing: border-box;
+}
+
+input[type="submit"] {
+  background-color: lightgreen;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+input[type="submit"]:hover {
+  background-color: green;
+}
+
+/*----------label-Styling für Formularfelder-----------*/
+label {
+  display: inline-block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: black;
+  background-color: lightgray;
+  font-size: 14px;
+  text-transform: full-size-kana;
+}
+
+/*---------Aktionen über Tabelle-----------*/
+.aktion-buttons {
+  display: flex;                    /* Horizontale Anordnung */
+  padding: 8px 16px;                /* Schlanker Innenabstand */
+  justify-content: center;          /* Zentrierung der Buttons */
+  gap: 20px;                        /* Abstand zwischen Buttons */
+  height: 60px;                     /* Höhe */
+}
+
+/*---------Optionen für Select2-Menü-----------*/
+.select2-results__option {
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+    padding: 4px 8px;
+}
+
+.select2-results__option img {
+    width: 22px;
+    height: 22px;
+    object-fit: cover;
+    margin-right: 8px;
+    border-radius: 3px;             /* optional: für abgerundete Bilder */
+}
+
+.select2-selection__rendered {
+    display: flex;
+    align-items: center;
+    font-size: 0.95rem;
+    padding-left: 4px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+/*----------Container für Radio-Buttons der Muskel-Lage----------*/
+.lage-container {
+    display: flex;
+    gap: 2rem;                      /* Abstand zwischen den Buttons */
+    margin-bottom: 1em;
+}
+
+.lage-container label {
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+    cursor: pointer;
+}
+
+/*----------Bild im Feld einer Auswahl----------*/
+.select2-selection__rendered img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    margin-right: 8px;
+    border-radius: 3px;
+    vertical-align: middle;
+}
+
+.select2-container--default .select2-selection--single {
+    min-height: 44px;          /* Höhe des Auswahlfeldes */
+    line-height: 44px;         /* Vertikale Zentrierung */
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+/*----------Header-Formatierung für Laufbild----------*/
+/* Container für das laufende Bild */
+.laufbild {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw; /* volle Bildschirmbreite */
+  height: 80px;
+  overflow: hidden;
+  z-index: 1;
+  white-space: nowrap;
+}
+
+/* Bild selbst */
+.laufbild img {
+  position: absolute;
+  top: 0;
+  left: 100%; /* Start außerhalb des sichtbaren Bereichs */
+  height: 80px; /* gleiche Höhe wie dein Header */
+  animation: scrollImage 30s linear infinite;
+  z-index: 1;
+}
+
+/* Animation: von rechts nach links */
+@keyframes scrollImage {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100vw);
+  }
+}
+
+/*----------Ein FELD: muskel_beschreibung verändern----------*/
+#muskel_beschreibung {
+  all: unset;
+  width: 100%;
+  height: 200px;
+  font-size: 1.1em;
+  padding: 10px;
+  resize: vertical; /* erlaubt manuelles Vergrößern */
+  box-sizing: border-box;
+}
+
+/*-----------------------------------------ENDE----------------------------------------------------------------- */
